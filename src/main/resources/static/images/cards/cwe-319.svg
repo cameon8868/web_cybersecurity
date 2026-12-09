@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="title">
+  <title id="title">Незашифрованные данные передаются по HTTP</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#172943"/>
+      <stop offset="1" stop-color="#10151f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect x="54" y="58" width="270" height="236" rx="18" fill="#1b2028" stroke="#43516a" stroke-width="4"/>
+  <path d="M54 102h270" stroke="#43516a" stroke-width="4"/>
+  <circle cx="80" cy="80" r="7" fill="#ff6b6b"/>
+  <circle cx="104" cy="80" r="7" fill="#ffbf69"/>
+  <circle cx="128" cy="80" r="7" fill="#8bd49c"/>
+  <text x="188" y="158" fill="#ff7272" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">HTTP</text>
+  <rect x="96" y="184" width="184" height="38" rx="8" fill="#2a3545"/>
+  <text x="116" y="210" fill="#f3f5f8" font-family="Arial,sans-serif" font-size="18">login: alex</text>
+  <rect x="96" y="232" width="184" height="38" rx="8" fill="#45252d"/>
+  <text x="116" y="258" fill="#ffb6b6" font-family="Arial,sans-serif" font-size="18">password: 1234</text>
+  <path d="M344 176h98" fill="none" stroke="#ff6b6b" stroke-width="8" stroke-linecap="round"/>
+  <path d="m429 158 20 18-20 18" fill="none" stroke="#ff6b6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="510" cy="176" r="40" fill="#45252d" stroke="#ff6b6b" stroke-width="5"/>
+  <path d="M485 176q25-28 50 0-25 28-50 0Z" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="510" cy="176" r="8" fill="#fff"/>
+  <text x="300" y="333" fill="#ffb6b6" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">ДАННЫЕ ВИДНЫ ПРИ ПЕРЕХВАТЕ</text>
+</svg>

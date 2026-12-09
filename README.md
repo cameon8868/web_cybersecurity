@@ -62,10 +62,12 @@ git clone https://github.com/cameon8868/web_cybersecurity.git
 cd web_cybersecurity
 
 # Linux / macOS
-./mvnw spring-boot:run
+./mvnw generate-resources spring-boot:run
+```
 
-# Windows
-mvnw.cmd spring-boot:run
+```powershell
+# Windows PowerShell
+.\mvnw.cmd generate-resources spring-boot:run
 ```
 
 После старта приложение доступно по адресу <http://localhost:8080> (если порт не изменён в настройках).

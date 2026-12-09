@@ -4,16 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Главная</title>
-  <link rel="stylesheet" href="../static/style.css" th:href="@{/style.css}">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <script type="module" th:src="@{/built/cards.js}" defer></script>
   <meta property="og:type" content="website">
 </head>
 
 <body>
     <header>
-      <h1>Web-Cybersecurity</h1>
+      <a class="header__logo" href="/general">Web-Cybersecurity</h2>
+      <nav class="nav">
+        <a class="header__nick" href="/general">Главная</a2>
+      </nav>
+      <span class="header__nick" th:text="${username}">Гость</span></h2>
     </header>
+                            
     <main>
-      <h1>Welcome, <span th:text="${username}"></span>!</h1>
+      <div id="cards-root"></div>
     </main>
 </body>
 </html>

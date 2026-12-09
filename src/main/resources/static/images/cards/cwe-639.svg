@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="title">
+  <title id="title">Подмена идентификатора открывает чужой профиль</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#183044"/>
+      <stop offset="1" stop-color="#11171f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="126" cy="135" r="37" fill="#4f8cff"/>
+  <path d="M66 265c5-53 28-80 60-80s55 27 60 80" fill="#315a96"/>
+  <text x="126" y="310" fill="#e8eaee" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">ВАШ ПРОФИЛЬ</text>
+  <rect x="225" y="98" width="155" height="76" rx="12" fill="#202a36" stroke="#ffbf69" stroke-width="4"/>
+  <text x="302" y="129" fill="#ffcf83" font-family="monospace" font-size="17" text-anchor="middle">/user/</text>
+  <text x="302" y="156" fill="#fff" font-family="monospace" font-size="24" font-weight="700" text-anchor="middle">42 → 43</text>
+  <path d="M195 145h24M385 145h31" stroke="#ffbf69" stroke-width="7" stroke-linecap="round"/>
+  <path d="m402 129 18 16-18 16" fill="none" stroke="#ffbf69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="482" cy="135" r="37" fill="#ff6b6b"/>
+  <path d="M422 265c5-53 28-80 60-80s55 27 60 80" fill="#a74450"/>
+  <rect x="443" y="226" width="78" height="54" rx="9" fill="#351d26" stroke="#ffd0d0" stroke-width="4"/>
+  <path d="M460 226v-12a22 22 0 0 1 44 0v12" fill="none" stroke="#ffd0d0" stroke-width="5"/>
+  <text x="482" y="310" fill="#ffd0d0" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">ЧУЖИЕ ДАННЫЕ</text>
+  <text x="300" y="345" fill="#ffcf83" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">НЕТ ПРОВЕРКИ ПРАВ ДОСТУПА</text>
+</svg>
