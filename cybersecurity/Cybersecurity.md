@@ -13,3 +13,5 @@
 3. [Отсутствие аутентификации для критичной функции (CWE-306) и Обход авторизации через управляемый пользователем ключ (CWE-639) (IDOR)](../cybersecurity/CWE-Vulnerabilities/3-CWE-639.md)
 
 4. [Открытое хранение пароля (CWE-256)](../cybersecurity/CWE-Vulnerabilities/4-CWE-256.md)
+
+5. [Критическая уязвимость в java21](../cybersecurity/CWE-Vulnerabilities/5-CWE-787.md)
